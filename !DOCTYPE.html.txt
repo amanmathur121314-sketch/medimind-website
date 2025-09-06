@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediMind - Chatbot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>MediMind Chatbot</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="chatbot.html">Chatbot</a>
+      <a href="resources.html">Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Talk to Our AI Counsellor</h2>
+      <p>Feel free to chat with MediMind for support and guidance.</p>
+      
+      <!-- Replace with your Botpress embed iframe -->
+      <iframe 
+        src="
+    <script src="https://cdn.botpress.cloud/webchat/v3.2/inject.js"></script>
+<script src="https://files.bpcontent.cloud/2025/09/01/12/20250901121622-XZ8UHKP0.js" defer></script>
+    " 
+        width="100%" 
+        height="600" 
+        style="border:none;">
+      </iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MediMind | Made with ❤️</p>
+  </footer>
+</body>
+</html>

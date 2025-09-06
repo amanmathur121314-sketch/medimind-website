@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediMind - Resources</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Mental Health Resources</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="chatbot.html">Chatbot</a>
+      <a href="resources.html">Resources</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Helpful Links</h2>
+      <ul>
+        <li><a href="https://www.who.int/mental_health/en/" target="_blank">WHO - Mental Health</a></li>
+        <li><a href="https://www.nimh.nih.gov/health" target="_blank">NIMH Resources</a></li>
+        <li><a href="https://www.verywellmind.com/" target="_blank">VeryWell Mind</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 MediMind | Made with ❤️</p>
+  </footer>
+</body>
+</html>
